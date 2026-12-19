@@ -1,4 +1,4 @@
-class Solution {
+class FloydTrianglePatternSolution {
     public void pattern13(int n) {
         int count = 1;
         for (int i = 1; i <= n; i++) {
@@ -13,7 +13,7 @@ class Solution {
 
 public class pattern13 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        FloydTrianglePatternSolution s = new FloydTrianglePatternSolution();
         s.pattern13(5);
     }
 }

@@ -1,4 +1,4 @@
-class Solution {
+class ConcentricNumberPatternSolution {
     public void pattern22(int n) {
         for (int i = n; i >= 1; i--) {
             for (int j = n; j >= 1; j--) {
@@ -36,7 +36,7 @@ class Solution {
 
 public class pattern22 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        ConcentricNumberPatternSolution s = new ConcentricNumberPatternSolution();
         s.pattern22(5);
     }
 }

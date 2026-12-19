@@ -1,6 +1,6 @@
 import java.util.*;
 
-class Solution {
+class ArrayChangeSolution {
     public int[] arrayChange(int[] nums, int[][] operations) {
 
         HashMap<Integer, Integer> map = new HashMap<>();
@@ -32,7 +32,7 @@ public class leetCode2295 {
         int nums[] = { 1, 2, 4, 6 };
         int operations[][] = { { 1, 3 }, { 4, 7 }, { 6, 1 } };
 
-        Solution sol = new Solution();
+        ArrayChangeSolution sol = new ArrayChangeSolution();
         nums = sol.arrayChange(nums.clone(), operations.clone());
 
         for (int i = 0; i < nums.length; i++) {

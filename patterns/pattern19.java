@@ -1,4 +1,4 @@
-class Solution {
+class ButterflyStarPatternSolution {
     public void pattern19(int n) {
         for (int i = 1; i <= n; i++) {
             for (int j = n; j >= i; j--)
@@ -30,7 +30,7 @@ class Solution {
 
 public class pattern19 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        ButterflyStarPatternSolution s = new ButterflyStarPatternSolution();
         s.pattern19(5);
     }
 }

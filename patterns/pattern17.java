@@ -1,4 +1,4 @@
-class Solution {
+class AlphabetHillPatternSolution {
     public void pattern17(int n) {
         for (int i = 1; i <= n; i++) {
             for (int k = 1; k <= n - i; k++) {
@@ -20,7 +20,7 @@ class Solution {
 
 public class pattern17 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        AlphabetHillPatternSolution s = new AlphabetHillPatternSolution();
         s.pattern17(5);
     }
 }

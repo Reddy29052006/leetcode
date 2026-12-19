@@ -1,4 +1,4 @@
-class Solution {
+class CanMakeSubsequenceSolution {
     public boolean canMakeSubsequence(String s, String t) {
         int a = 0, b = 0, n = s.length();
         for (char c : t.toCharArray()) {
@@ -18,7 +18,7 @@ class Solution {
 public class Subsequence3983 {
     public static void main(String[] args) {
 
-        Solution solution = new Solution();
+        CanMakeSubsequenceSolution solution = new CanMakeSubsequenceSolution();
 
         System.out.println(solution.canMakeSubsequence("cat", "chat"));
     }

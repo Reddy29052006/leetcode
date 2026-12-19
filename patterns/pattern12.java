@@ -1,4 +1,4 @@
-class Solution {
+class SymmetricNumberPyramidPatternSolution {
     public void pattern12(int n) {
         for (int i = n; i >= 1; i--) {
             for (int k = 1; k <= n - i + 1; k++)
@@ -17,7 +17,7 @@ class Solution {
 
 public class pattern12 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        SymmetricNumberPyramidPatternSolution s = new SymmetricNumberPyramidPatternSolution();
         s.pattern12(5);
     }
 }

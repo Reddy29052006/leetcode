@@ -1,4 +1,4 @@
-class Solution {
+class DiamondStarPatternSolution {
     public void pattern9(int n) {
         for (int i = 1; i <= n; i++) {
             for (int k = n - i; k >= 0; k--) {
@@ -24,7 +24,7 @@ class Solution {
 
 public class pattern9 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        DiamondStarPatternSolution s = new DiamondStarPatternSolution();
         s.pattern9(5);
     }
 }

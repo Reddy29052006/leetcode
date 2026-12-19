@@ -1,4 +1,4 @@
-class Solution {
+class StarPyramidPatternSolution {
     public void pattern7(int n) {
         for (int i = 1; i <= n; i++) {
             for (int k = n - i; k >= 0; k--) {
@@ -14,7 +14,7 @@ class Solution {
 
 public class pattern7 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        StarPyramidPatternSolution s = new StarPyramidPatternSolution();
         s.pattern7(5);
     }
 }

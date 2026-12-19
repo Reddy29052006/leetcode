@@ -1,4 +1,4 @@
-class Solution {
+class InvertedAlphabetTrianglePatternSolution {
     public void pattern15(int n) {
         for (int i = n; i >= 1; i--) {
             for (int j = 1; j <= i; j++) {
@@ -12,7 +12,7 @@ class Solution {
 
 public class pattern15 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        InvertedAlphabetTrianglePatternSolution s = new InvertedAlphabetTrianglePatternSolution();
         s.pattern15(5);
     }
 }

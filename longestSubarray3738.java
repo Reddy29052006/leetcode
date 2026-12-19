@@ -1,4 +1,4 @@
-class Solution {
+class LongestNondecreasingSubarraySolution {
 
     public int longestSubarray(int[] nums) {
         int n = nums.length;
@@ -32,7 +32,7 @@ public class longestSubarray3738 {
     public static void main(String[] args) {
         int nums[] = { 1, 5, -10, 5 };
 
-        Solution sol = new Solution();
+        LongestNondecreasingSubarraySolution sol = new LongestNondecreasingSubarraySolution();
         int length = sol.longestSubarray(nums.clone());
 
         System.out.println("length = " + length);

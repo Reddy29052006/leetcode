@@ -1,5 +1,5 @@
 
-class Solution {
+class LargestAbsoluteValuesProductSolution {
     public long maxProduct(int[] nums) {
         long first = 0;
         long second = 0;
@@ -27,7 +27,7 @@ class Solution {
 
 public class Maximum3732 {
     public static void main(String[] args) {
-        Solution solution = new Solution();
+        LargestAbsoluteValuesProductSolution solution = new LargestAbsoluteValuesProductSolution();
 
         int nums[] = { -100000, -100000, -100000 };
         solution.maxProduct(nums);

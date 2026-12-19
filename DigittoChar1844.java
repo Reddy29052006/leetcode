@@ -1,4 +1,4 @@
-class Solution {
+class ReplaceDigitsSolution {
     public String replaceDigits(String s) {
         StringBuffer st = new StringBuffer(s);
         for (int i = 1; i < st.length(); i += 2) {
@@ -13,7 +13,7 @@ class Solution {
 
 public class DigittoChar1844 {
     public static void main(String[] args) {
-        Solution sol = new Solution();
+        ReplaceDigitsSolution sol = new ReplaceDigitsSolution();
 
         String s = "a1c1e1";
         s = sol.replaceDigits(s);

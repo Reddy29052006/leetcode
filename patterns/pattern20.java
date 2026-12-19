@@ -1,4 +1,4 @@
-class Solution {
+class HourglassStarPatternSolution {
     public void pattern20(int n) {
         for (int i = n; i >= 1; i--) {
             for (int j = n; j >= i; j--)
@@ -30,7 +30,7 @@ class Solution {
 
 public class pattern20 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        HourglassStarPatternSolution s = new HourglassStarPatternSolution();
         s.pattern20(5);
     }
 }

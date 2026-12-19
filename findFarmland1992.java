@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-class Solution {
+class FindFarmlandSolution {
     public int[][] findFarmland(int[][] land) {
 
         int m = land.length;
@@ -43,7 +43,7 @@ class Solution {
 public class findFarmland1992 {
     public static void main(String[] args) {
         int[][] land = { { 1, 0, 0 }, { 0, 1, 1 }, { 0, 1, 1 } };
-        Solution sol = new Solution();
+        FindFarmlandSolution sol = new FindFarmlandSolution();
         sol.findFarmland(land);
     }
 }

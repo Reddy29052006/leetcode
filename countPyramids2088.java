@@ -1,5 +1,5 @@
 
-class Solution {
+class CountPyramidsSolution {
     int count = 0;
 
     void up(int[][] grid, int i, int j) {
@@ -63,7 +63,7 @@ public class countPyramids2088 {
                 { 0, 1, 0, 0, 1 }
         };
 
-        Solution sol = new Solution();
+        CountPyramidsSolution sol = new CountPyramidsSolution();
         System.out.println(sol.countPyramids(grid));
     }
 }

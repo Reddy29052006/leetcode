@@ -1,4 +1,4 @@
-class Solution {
+class AlternatingBinaryTrianglePatternSolution {
     public void pattern11(int n) {
         int state = 1;
 
@@ -19,7 +19,7 @@ class Solution {
 
 public class pattern11 {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        AlternatingBinaryTrianglePatternSolution s = new AlternatingBinaryTrianglePatternSolution();
         s.pattern11(5);
     }
 }
